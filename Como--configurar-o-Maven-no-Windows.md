@@ -1,5 +1,7 @@
 ##Apache Maven
 
+* Pre-requisito ter instalado o Java usando a variável de ambiente JAVA_HOME, verificar esta [página](https://github.com/tudoNoob/poseidon/wiki/Como-configurar-o-Java--no-Windows) da wiki.
+
 * Faça o donwload dos binários do Maven no [site](https://maven.apache.org/download.cgi?Preferred=ftp://mirror.reverse.net/pub/apache/)
 
 * Extraia os arquivos do maven para uma pasta qualquer, exemplo: C:/apache-maven-3.3

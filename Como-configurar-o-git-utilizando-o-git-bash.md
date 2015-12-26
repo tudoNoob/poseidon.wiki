@@ -7,7 +7,7 @@
 
 `ssh-keygen -t rsa -b 4096 -C "your_email@example.com"`
 
-`Enter file in which to save the key (/Users/you/.ssh/id_rsa): [Press enter]`
+`Enter file in which to save the key (/Users/you/.ssh/id_rsa): [Press enter]` <-- Se o arquivo já existe é preciso criar outro arquivo.
 
 `Enter passphrase (empty for no passphrase): [Type a passphrase]`
 

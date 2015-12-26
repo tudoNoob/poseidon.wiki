@@ -45,3 +45,8 @@ Para conectar um repo a uma origin:
 Para deletar algo na origin:
 
 `git rm --cached nomeDoArquivo`
+
+
+##Referência
+
+[Roger Dudler](http://rogerdudler.github.io/git-guide/index.pt_BR.html)
